@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bestiář – Detail nestvůry</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">🐉 Bestiář nestvůr</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Přepnout navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">← Zpět na seznam</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.spskt.cz" target="_blank">SPŠ Klatovy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/sfaulova" target="_blank">GitHub</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- OBSAH -->
+    <main class="container my-5">
+        <div class="row g-4">
+
+            <!-- LEVÁ KARTA – INFORMACE -->
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h2 class="card-title h3">Kostlivec</h2>
+                        
+                        <div class="mb-3">
+                            <h6 class="text-muted">Charakteristika</h6>
+                            <span class="badge bg-secondary">nemrtvý</span>
+                            <span class="badge bg-secondary">ozbrojený</span>
+                        </div>
+
+                        <p class="card-text">
+                            Kostlivec je nemrtvá bytost povolaná temnou magií nebo prokletím starých hrobek.
+                            Je tvořen pouze kostmi, které drží pohromadě magická energie.
+                        </p>
+
+                        <p class="card-text">
+                            Tito tvorové se často nacházejí v ruinách, kobkách a zapomenutých kryptách.
+                            Jsou odolní vůči bolesti, necítí strach a bez váhání útočí na živé.
+                        </p>
+
+                        <div class="mt-4">
+                            <h6>Obtížnost</h6>
+                            <div class="progress mb-3">
+                                <div class="progress-bar" style="width: 35%">Nízká</div>
+                            </div>
+
+                            <h6>Vyhýbavost</h6>
+                            <div class="progress mb-3">
+                                <div class="progress-bar bg-warning" style="width: 45%">Střední</div>
+                            </div>
+
+                            <h6>Síla útoku</h6>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" style="width: 40%">Střední</div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 p-3 bg-light rounded">
+                            <h6 class="mb-2">💡 Slabina</h6>
+                            <p class="mb-0 small">
+                                Drtivé poškození – palice nebo kladiva jsou proti nim
+                                mnohem účinnější než meče. Bez magie, která je drží pohromadě,
+                                se jejich tělo rozpadne na hromadu kostí.
+                            </p>
+                        </div>
+
+                        <div class="mt-3 text-center">
+                            <a href="index.html" class="btn btn-outline-primary">← Zpět na seznam</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRAVÁ KARTA – GALERIE -->
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h4 class="card-title mb-4">Galerie</h4>
+
+                        <!-- KARUSEL -->
+                        <div id="carouselDetail" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+
+                                <div class="carousel-item active">
+                                    <img src="skeleton-swordsman1.png" class="d-block w-100 rounded" alt="Kostlivec - Šermíř" style="max-height: 400px; object-fit: cover;">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="skeleton-keyholder1.png" class="d-block w-100 rounded" alt="Kostlivec - Klíčník" style="max-height: 400px; object-fit: cover;">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="skeleton-king.png" class="d-block w-100 rounded" alt="Král Kostlivců" style="max-height: 400px; object-fit: cover;">
+                                </div>
+
+                            </div>
+
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDetail" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselDetail" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="mt-4">
+                            <h5>Popis</h5>
+                            <p>
+                                Kostlivci jsou jedni z nejběžnějších nemrtvých tvorů, které můžete potkat v podzemních kobkách a starých hrobkách.
+                                Jejich kosti jsou často vylepšeny magií a někdy i zbraněmi z doby jejich zesnulého života.
+                            </p>
+                            
+                            <h6 class="mt-3">Chování</h6>
+                            <ul>
+                                <li>Agresivní a neprovádí jednání</li>
+                                <li>Útočí na první pohled na živou bytost</li>
+                                <li>Často se vyskytují v skupinách</li>
+                                <li>Bezpečí v temnu a klidu kostela či hrobky</li>
+                            </ul>
+
+                            <h6 class="mt-3">Výskyt</h6>
+                            <ul>
+                                <li>🏚️ Staré hrobky a katakomby</li>
+                                <li>🕷️ Opuštěné dungeony</li>
+                                <li>⛪ Posvěcená místa pod účinkem temné magie</li>
+                                <li>🗻 Ruiny prvotních civilizací</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Bestiář. Všechna práva vyhrazena.</p>
+            <small>Vytvořeno pro SPŠ Klatovy</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
